@@ -1,7 +1,7 @@
 # AGENTS.md（whitebox-blog 工作区快照 · 示例）
 
 > 由 **记忆同步任务（`memsync`，06:00 / 按需触发）** 自动生成并维护，严禁手工编辑。
-> 所属工作区：whitebox-blog（`/path/to/workspaces/whitebox-blog`）｜定位：WhiteBox开源技术博客演示仓｜最近同步：2026-11-16
+> 所属工作区：whitebox-blog（`/path/to/workspaces/whitebox-blog`）｜定位：WhiteBox 开源技术博客演示仓｜最近同步：2026-11-16
 > **完整记忆入口**：[GEMINI.md](GEMINI.md)（正文在 `.gemini/memories/`）；全局规范见上层全局 `GEMINI.md`。
 
 ## 一、本项目主线进展与现状

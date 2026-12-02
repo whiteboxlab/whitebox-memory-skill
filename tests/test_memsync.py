@@ -4,6 +4,7 @@ import datetime as dt
 import json
 import os
 import platform
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -433,27 +434,20 @@ class TestWhiteBoxMemorySkill(unittest.TestCase):
         self.assertIn("warns=0", res_ok.stdout)
 
     def test_no_private_data_or_uv_leaks_in_repo(self) -> None:
-        forbidden = [
-            "PRIVATE_USER",
-            "D:\\workspace",
-            "ProjectAlpha",
-            "ProjectBeta",
-            "ProjectGamma",
-            "private-account",
-            "198.51.100.1",
-            "OldAlias",
-            "xwechat_files",
-            "openscreen-data",
-            "Private Name",
-            "0000000000",
-            "example.com",
+        forbidden_patterns = [
+            re.compile(r"[A-Za-z]:\\Users\\[^\\\s\"']+"),
+            re.compile(r"/Users/[^/\s\"']+"),
+            re.compile(r"[A-Za-z]:\\(?:software|work)\\", re.IGNORECASE),
+            re.compile(r"\b(?:127\.0\.0\.1|localhost):789\d\b"),
+            re.compile(r"xwechat_files|openscreen-data", re.IGNORECASE),
         ]
         for path in SKILL_ROOT.rglob("*"):
-            if not path.is_file() or "__pycache__" in path.parts or path.name == "test_memsync.py":
+            if not path.is_file() or "__pycache__" in path.parts or ".git" in path.parts or path.name == "test_memsync.py":
                 continue
             txt = path.read_text(encoding="utf-8", errors="ignore")
-            for term in forbidden:
-                self.assertNotIn(term, txt, f"Found private/forbidden string '{term}' in {path}")
+            for pat in forbidden_patterns:
+                m = pat.search(txt)
+                self.assertIsNone(m, f"Found private/forbidden pattern '{pat.pattern}' ({m.group(0) if m else ''}) in {path}")
             # Also check no 'uv run' left inside operational scripts/templates
             if path.suffix in (".py", ".json") or "templates" in path.parts or "SKILL" in path.name:
                 self.assertNotIn("uv run", txt, f"Found 'uv run' dependency in {path}")

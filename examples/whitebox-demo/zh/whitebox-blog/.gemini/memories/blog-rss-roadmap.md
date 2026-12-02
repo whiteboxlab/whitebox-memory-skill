@@ -1,6 +1,6 @@
 ---
 name: blog-rss-roadmap
-description: 【2026-11-16 项目·示例】WhiteBox开源博客站点当前状态与下一步里程碑
+description: 【2026-11-16 项目·示例】WhiteBox 开源博客站点当前状态与下一步里程碑
 digest: 标签筛选与静态构建已完成；待补 Atom/RSS 输出与暗色主题开关
 metadata:
   type: project
@@ -10,7 +10,7 @@ metadata:
   sync: auto
 ---
 
-# WhiteBox博客演示项目进展（示例）
+# WhiteBox 博客演示项目进展（示例）
 
 - **已完成**：静态构建链路、Markdown Frontmatter 解析、按标签筛选和每页 10 篇分页。
 - **技术取舍**：搜索索引直接随构建产物生成一份轻量 JSON，不引入后端搜索引擎，保持纯静态托管。

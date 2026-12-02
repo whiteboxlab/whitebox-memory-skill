@@ -1,7 +1,7 @@
 ---
 name: whitebox-memory
 description: >-
-  为 Antigravity IDE 安装、迁移或二次定制 WhiteBox（WhiteBox）双层本地记忆系统
+  为 Antigravity IDE 安装、迁移或二次定制 WhiteBox 双层本地记忆系统
   （GEMINI.md 索引正文 + 可选 AGENTS.md 热缓存快照）。当用户需要部署跨会话记忆、
   迁移旧版 GEMINI.md/AGENTS.md、切换双层/纯索引模式、开启可选定时同步或改造
   memsync.py 时使用。暂不支持 Antigravity CLI (agy)。安装完成后日常全靠
@@ -127,7 +127,7 @@ English version: [SKILL.md](./SKILL.md)
 - 配置字段与 CLI 手册：[schema-and-config.zh-CN.md](./references/schema-and-config.zh-CN.md) | [schema-and-config.md](./references/schema-and-config.md)
 - 排障与模式切换：[troubleshooting.zh-CN.md](./references/troubleshooting.zh-CN.md) | [troubleshooting.md](./references/troubleshooting.md)
 - 模板目录：`templates/zh/` 与 `templates/en/`、`templates/shared/`
-- 「WhiteBox」脱敏完整示例库：[examples/whitebox-demo/](./examples/whitebox-demo/)
+- WhiteBox 脱敏完整示例库：[examples/whitebox-demo/](./examples/whitebox-demo/)
 
 ---
 

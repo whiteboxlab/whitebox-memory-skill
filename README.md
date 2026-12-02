@@ -118,4 +118,4 @@ python3 -m unittest discover -s tests -p "test_*.py"
 
 ## License
 
-MIT — [WhiteBox (`whiteboxlab`)](./LICENSE) · Xiaohongshu: **WhiteBox**
+MIT — [WhiteBox (`whiteboxlab`)](./LICENSE)

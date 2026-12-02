@@ -9,7 +9,7 @@
 
 **一个让 AI 自己动手把双层本地记忆系统（`GEMINI.md` 索引正文 + 可选 `AGENTS.md` 热缓存）装进你电脑的开源 Skill。**
 
-[English README](./README.md) | [安装向导 SKILL](./SKILL.zh-CN.md) | [架构设计](./references/architecture.zh-CN.md) | [WhiteBox示例库](./examples/whitebox-demo/)
+[English README](./README.md) | [安装向导 SKILL](./SKILL.zh-CN.md) | [架构设计](./references/architecture.zh-CN.md) | [WhiteBox 示例库](./examples/whitebox-demo/)
 
 </div>
 
@@ -100,7 +100,7 @@ whitebox-memory-skill/
 │   ├── architecture.zh-CN.md     # 架构设计、淘汰 LFU 的原因与取舍（含英文版）
 │   ├── schema-and-config.zh-CN.md# 状态位、frontmatter 与 CLI 手册（含英文版）
 │   └── troubleshooting.zh-CN.md  # 模式切换、24KB 上限与卸载回滚（含英文版）
-├── examples/whitebox-demo/       # 脱敏版「WhiteBox」中英文演示库
+├── examples/whitebox-demo/       # 脱敏版 WhiteBox 中英文演示库
 └── tests/test_memsync.py         # 沙箱隔离单元测试
 ```
 
@@ -118,4 +118,4 @@ python -m unittest discover -s tests -p "test_*.py"
 
 ## 开源协议与作者
 
-[MIT License](./LICENSE) — **WhiteBox (`whiteboxlab`)** · 小红书：**WhiteBox**
+[MIT License](./LICENSE) — **WhiteBox (`whiteboxlab`)**
